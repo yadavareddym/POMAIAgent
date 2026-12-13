@@ -76,7 +76,7 @@ test.describe('Login Page UI and Validation', () => {
 
   test('TC_LOGIN_004 - Verify dashboard navigation and summary elements', async ({ adminLoginPage, page }) => {
 
-    test.fixme(requiresCredentials, credentialSkipReason);
+    test.skip(requiresCredentials, credentialSkipReason);
 
     await adminLoginPage.login(BASE_USER, BASE_PASS);
     await adminLoginPage.verifyLoginSuccess();
@@ -106,7 +106,9 @@ test.describe('Login Page UI and Validation', () => {
       'Purchases Outstandings',
       'Sales Outstandings'
     ]) {
-      await expect(page.getByText(label, { exact: true })).toBeVisible();
+      await expect(
+        page.locator('#ewContentColumn').getByText(label, { exact: true })
+      ).toBeVisible();
     }
   });
 
