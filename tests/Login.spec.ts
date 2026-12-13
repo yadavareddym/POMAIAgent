@@ -76,7 +76,7 @@ test.describe('Login Page UI and Validation', () => {
 
   test('TC_LOGIN_004 - Verify dashboard navigation and summary elements', async ({ adminLoginPage, page }) => {
 
-    test.skip(requiresCredentials, credentialSkipReason);
+    test.fixme(requiresCredentials, credentialSkipReason);
 
     await adminLoginPage.login(BASE_USER, BASE_PASS);
     await adminLoginPage.verifyLoginSuccess();
