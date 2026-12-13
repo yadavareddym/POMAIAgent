@@ -85,8 +85,13 @@ test.describe('Login Page UI and Validation', () => {
       'Dashboard',
       'Stock Items',
       'Suppliers',
-      'Customers'
-     
+      'Purchases',
+      'Customers',
+      'Sales',
+      'Outstandings',
+      'Administrator',
+      /Help \(Categories\)/,
+      /Settings/
     ];
 
     for (const name of navigationNames) {
