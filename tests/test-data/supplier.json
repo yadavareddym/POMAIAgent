@@ -1,0 +1,58 @@
+
+[
+  {
+    "supplierName": "QA Supplier Playwright",
+    "address": "123 Automation Street",
+    "city": "Hyderabad",
+    "country": "India",
+    "contactPerson": "Automation Tester",
+    "phoneNumber": "0401234567",
+    "email": "qa.supplier@example.com",
+    "mobileNumber": "9876543210",
+    "notes": "Created by Playwright supplier automation test"
+  },
+  {
+    "supplierName": "ABC Technologies",
+    "address": "45 IT Park Road",
+    "city": "Bangalore",
+    "country": "India",
+    "contactPerson": "Rahul Kumar",
+    "phoneNumber": "0801234567",
+    "email": "abc.supplier@example.com",
+    "mobileNumber": "9876543211",
+    "notes": "Automation test supplier two"
+  },
+  {
+    "supplierName": "Global Software Solutions",
+    "address": "78 Tech Street",
+    "city": "Chennai",
+    "country": "India",
+    "contactPerson": "Priya Sharma",
+    "phoneNumber": "0441234567",
+    "email": "global.supplier@example.com",
+    "mobileNumber": "9876543212",
+    "notes": "Automation test supplier three"
+  },
+  {
+    "supplierName": "NextGen Systems",
+    "address": "56 Cyber Avenue",
+    "city": "Pune",
+    "country": "India",
+    "contactPerson": "Arun Kumar",
+    "phoneNumber": "0201234567",
+    "email": "nextgen.supplier@example.com",
+    "mobileNumber": "9876543213",
+    "notes": "Automation test supplier four"
+  },
+  {
+    "supplierName": "Digital World Pvt Ltd",
+    "address": "90 Business Road",
+    "city": "Mumbai",
+    "country": "India",
+    "contactPerson": "Sneha Reddy",
+    "phoneNumber": "0221234567",
+    "email": "digital.supplier@example.com",
+    "mobileNumber": "9876543214",
+    "notes": "Automation test supplier five"
+  }
+]

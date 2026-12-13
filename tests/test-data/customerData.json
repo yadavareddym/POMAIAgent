@@ -1,0 +1,57 @@
+[
+  {
+    "customerName": "QA Customer One",
+    "address": "123 Automation Street",
+    "city": "Hyderabad",
+    "country": "India",
+    "contactPerson": "Automation Tester",
+    "phoneNumber": "0401234567",
+    "email": "customer1@example.com",
+    "mobileNumber": "9876543210",
+    "notes": "Created using Playwright"
+  },
+  {
+    "customerName": "QA Customer Two",
+    "address": "456 Testing Street",
+    "city": "Bangalore",
+    "country": "India",
+    "contactPerson": "QA Engineer",
+    "phoneNumber": "0801234567",
+    "email": "customer2@example.com",
+    "mobileNumber": "9876543211",
+    "notes": "Second automation customer"
+  },
+  {
+    "customerName": "QA Customer Three",
+    "address": "789 Quality Avenue",
+    "city": "Chennai",
+    "country": "India",
+    "contactPerson": "Senior Tester",
+    "phoneNumber": "0441234567",
+    "email": "customer3@example.com",
+    "mobileNumber": "9876543212",
+    "notes": "Third automation customer"
+  },
+  {
+    "customerName": "QA Customer Four",
+    "address": "21 Regression Road",
+    "city": "Pune",
+    "country": "India",
+    "contactPerson": "Automation Lead",
+    "phoneNumber": "0201234567",
+    "email": "customer4@example.com",
+    "mobileNumber": "9876543213",
+    "notes": "Fourth automation customer"
+  },
+  {
+    "customerName": "QA Customer Five",
+    "address": "90 Playwright Lane",
+    "city": "Mumbai",
+    "country": "India",
+    "contactPerson": "Framework Engineer",
+    "phoneNumber": "0221234567",
+    "email": "customer5@example.com",
+    "mobileNumber": "9876543214",
+    "notes": "Fifth automation customer"
+  }
+]

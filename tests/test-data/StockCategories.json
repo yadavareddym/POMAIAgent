@@ -1,0 +1,29 @@
+[
+  {
+    "category": "1",
+    "supplier": "Supplier-00000001854",
+    "stockName": "QA Stock Item 01",
+    "unitOfMeasurement": "52",
+    "purchasingPrice": "100",
+    "sellingPrice": "150",
+    "notes": "Created using Playwright automation"
+  },
+  {
+    "category": "2",
+    "supplier": "Supplier-00000002705",
+    "stockName": "QA Stock Item 02",
+    "unitOfMeasurement": "2121",
+    "purchasingPrice": "200",
+    "sellingPrice": "250",
+    "notes": "Testing stock item automation"
+  },
+  {
+    "category": "1",
+    "supplier": "Supplier-00000002701",
+    "stockName": "QA Stock Item 03",
+    "unitOfMeasurement": "3232",
+    "purchasingPrice": "300",
+    "sellingPrice": "350",
+    "notes": "ERP regression testing"
+  }
+]
